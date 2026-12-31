@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مركز المنارة للحلاقة والحمّام البخاري — الرحبة، بنغازي</title>
+<meta name="description" content="مركز المنارة للحلاقة والحمّام البخاري في الرحبة، بنغازي: حلاقة، حمّام بخاري ومغربي، ساونا، جاكوزي، مساج وتنظيف بشرة. للحجز 0930266664.">
+<meta property="og:title" content="مركز المنارة للحلاقة والحمّام البخاري">
+<meta property="og:description" content="راحة جسمك ومظهرك الأنيق في مكان واحد — الرحبة، بنغازي.">
+<meta property="og:image" content="assets/steam.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d100e'/%3E%3Cpath d='M28 52 L31 22 h2 L36 52 Z' fill='%23ece3d0'/%3E%3Ccircle cx='32' cy='17' r='4' fill='%23c79a4b'/%3E%3Cpath d='M36 15 L54 8 L54 24 Z' fill='%23c79a4b' opacity='.55'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Kufi";src:url(assets/NotoKufiArabic-ExtraBold.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"Kufi";src:url(assets/NotoKufiArabic-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"SansAr";src:url(assets/NotoSansArabic-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"SansAr";src:url(assets/NotoSansArabic-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+*{box-sizing:border-box;margin:0}
+:root{--ink:#0d100e;--panel:#151916;--panel2:#1b201c;--bone:#ece3d0;--muted:#aaa08c;--brass:#c79a4b;--brass2:#e0bc76;--line:#2b302a;--r:18px}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--bone);font-family:"SansAr",Tahoma,sans-serif;line-height:1.8;overflow-x:hidden}
+h1,h2,h3,.kufi{font-family:"Kufi","SansAr",sans-serif;line-height:1.35}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:6px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(13,16,14,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;gap:18px;padding:10px 0}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none}
+.logo svg{width:42px;height:42px;flex:none}
+.logo b{font-family:"Kufi";font-size:1.25rem;display:block;line-height:1.2}
+.logo small{color:var(--muted);font-size:.78rem}
+nav{margin-inline-start:auto;display:flex;gap:22px}
+nav a{text-decoration:none;color:var(--muted);font-size:.95rem}
+nav a:hover{color:var(--brass2)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--brass);background:var(--brass);color:#171207;
+ font-family:"Kufi";font-weight:700;font-size:.95rem;padding:10px 20px;border-radius:999px;text-decoration:none;cursor:pointer;
+ transition:transform .16s cubic-bezier(.23,1,.32,1),background .16s}
+.btn:hover{background:var(--brass2)}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:var(--bone);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--brass);color:var(--brass2)}
+.hbar .btn{padding:8px 16px}
+/* hero */
+.hero{position:relative;padding:56px 0 70px;overflow:hidden}
+.beam{position:absolute;top:70px;inset-inline-start:-10%;width:75%;height:2px;background:var(--brass);opacity:.35;
+ transform:rotate(-7deg);transform-origin:right;box-shadow:0 0 24px 3px rgba(199,154,75,.35);pointer-events:none}
+.hero-g{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;position:relative}
+.kicker{color:var(--brass2);font-family:"Kufi";font-weight:700;font-size:.95rem;margin-bottom:14px}
+h1{font-size:clamp(2.3rem,5.2vw,4.1rem);font-weight:800}
+h1 .hl{color:var(--brass2)}
+.lead{color:var(--muted);font-size:1.12rem;max-width:34em;margin:18px 0 26px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}
+.hero-meta b{color:var(--bone);font-family:"Kufi";display:block;font-size:1.05rem}
+.arches{position:relative;min-height:520px}
+.arch{border-radius:999px 999px 20px 20px;overflow:hidden;border:1px solid var(--line)}
+.arch img{width:100%;height:100%;object-fit:cover}
+.arch.main{position:absolute;inset-inline-start:8%;top:0;width:66%;height:520px}
+.arch.small{position:absolute;inset-inline-end:0;bottom:-6px;width:46%;height:330px;border:6px solid var(--ink)}
+.arch-cap{position:absolute;bottom:16px;inset-inline-start:14%;background:rgba(13,16,14,.85);border:1px solid var(--line);
+ padding:6px 16px;border-radius:999px;font-family:"Kufi";font-size:.88rem}
+.wisp{position:absolute;width:120px;height:190px;border-radius:50%;background:rgba(236,227,208,.13);filter:blur(28px);
+ animation:rise 7s ease-in-out infinite;pointer-events:none}
+.wisp.w1{inset-inline-start:18%;bottom:60px} .wisp.w2{inset-inline-start:44%;bottom:30px;animation-delay:2.4s;width:90px}
+@keyframes rise{0%,100%{transform:translateY(0);opacity:.35}50%{transform:translateY(-46px);opacity:.8}}
+/* marquee */
+.marq{border-block:1px solid var(--line);background:var(--panel);overflow:hidden;padding:13px 0}
+.marq-in{display:flex;gap:0;width:max-content;animation:marq 30s linear infinite}
+.marq span{font-family:"Kufi";font-weight:700;font-size:1.05rem;padding:0 22px;white-space:nowrap}
+.marq i{color:var(--brass);font-style:normal}
+@keyframes marq{to{transform:translateX(50%)}}
+section{padding:74px 0}
+.sec-h{max-width:44em;margin-bottom:38px}
+.sec-h h2{font-size:clamp(1.7rem,3.4vw,2.5rem);font-weight:800;margin-bottom:8px}
+.sec-h p{color:var(--muted)}
+/* ritual */
+.ritual{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rit{position:relative;border-radius:999px 999px 20px 20px;overflow:hidden;height:430px;border:1px solid var(--line);
+ cursor:pointer;text-align:right;padding:0;background:none;width:100%}
+.rit img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.23,1,.32,1)}
+.rit:hover img{transform:scale(1.05)}
+.rit figcaption{position:absolute;inset-inline:0;bottom:0;padding:44px 22px 18px;color:var(--bone);
+ background:linear-gradient(to top,rgba(10,12,10,.92),transparent)}
+.rit h3{font-size:1.5rem} .rit p{color:#cfc6ae;font-size:.92rem;line-height:1.7}
+/* services */
+.tools{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:28px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{background:var(--panel);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:8px 18px;
+ font-family:"Kufi";font-weight:700;font-size:.92rem;cursor:pointer;transition:all .16s}
+.tab:hover{color:var(--bone);border-color:var(--brass)}
+.tab.on{background:var(--brass);color:#171207;border-color:var(--brass)}
+.search{margin-inline-start:auto;background:var(--panel);border:1px solid var(--line);border-radius:999px;
+ color:var(--bone);padding:10px 18px;font-family:inherit;font-size:.95rem;min-width:210px}
+.search::placeholder{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;
+ transition:border-color .2s,transform .2s}
+.card:hover{border-color:#454c40;transform:translateY(-3px)}
+.card figure{position:relative}
+.card figure img{width:100%;height:190px;object-fit:cover}
+.chip{position:absolute;top:12px;inset-inline-start:12px;background:rgba(13,16,14,.85);border:1px solid var(--line);
+ color:var(--brass2);font-size:.8rem;font-family:"Kufi";font-weight:700;padding:3px 12px;border-radius:999px}
+.card-b{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.card-h h3{font-size:1.18rem}
+.price{font-family:"Kufi";font-weight:800;color:var(--brass2);font-size:1.35rem;white-space:nowrap}
+.price small{font-size:.8rem;color:var(--muted)}
+.desc{color:var(--muted);font-size:.94rem;line-height:1.75;flex:1}
+.meta{color:var(--muted);font-size:.85rem}
+.card-a{display:flex;gap:10px;margin-top:8px}
+.card-a .btn{flex:1;justify-content:center;padding:9px 10px;font-size:.9rem}
+.btn.add[aria-pressed="true"]{background:var(--bone);border-color:var(--bone)}
+.empty{display:none;text-align:center;color:var(--muted);padding:50px 0;font-family:"Kufi";font-size:1.1rem}
+.note{color:var(--muted);font-size:.86rem;margin-top:22px}
+/* specialist + visit */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split .arch{height:460px}
+.facts{list-style:none;padding:0;display:grid;gap:14px;margin-top:22px}
+.facts li{display:flex;gap:12px;align-items:flex-start;color:var(--muted)}
+.facts b{color:var(--bone)}
+.facts .dot{width:9px;height:9px;border-radius:50%;background:var(--brass);flex:none;margin-top:11px}
+.visit{background:var(--panel);border-block:1px solid var(--line)}
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.vcard{border:1px solid var(--line);border-radius:var(--r);padding:24px;background:var(--panel2)}
+.vcard h3{font-size:1.1rem;margin-bottom:6px;color:var(--brass2)}
+.vcard p{color:var(--muted);font-size:.95rem}
+.vcard a{color:var(--bone);text-decoration-color:var(--brass)}
+.big-phone{font-family:"Kufi";font-weight:800;font-size:1.6rem;direction:ltr;display:inline-block}
+/* booking */
+.book-g{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+.sel{border:1px dashed #454c40;border-radius:var(--r);padding:22px;min-height:120px}
+.sel h3{margin-bottom:10px}
+.sel ul{list-style:none;padding:0;display:grid;gap:8px}
+.sel li{display:flex;justify-content:space-between;gap:10px;background:var(--panel);border:1px solid var(--line);
+ border-radius:12px;padding:8px 14px;font-size:.95rem}
+.sel li button{background:none;border:none;color:var(--brass2);cursor:pointer;font-family:inherit}
+.sel .none{color:var(--muted)}
+.sel .total{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-family:"Kufi";font-weight:700}
+form.book{display:grid;gap:14px}
+form.book label{font-family:"Kufi";font-weight:700;font-size:.92rem;display:grid;gap:6px}
+form.book input,form.book select{background:var(--panel);border:1px solid var(--line);border-radius:12px;color:var(--bone);
+ padding:12px 16px;font-family:inherit;font-size:1rem;width:100%}
+form.book .btn{justify-content:center;padding:14px;font-size:1.05rem}
+/* dialog */
+dialog{margin:auto;border:1px solid var(--line);background:var(--panel);color:var(--bone);border-radius:22px;padding:0;
+ width:min(560px,92vw);max-height:88vh;overflow:auto}
+dialog::backdrop{background:rgba(5,7,6,.78);backdrop-filter:blur(4px)}
+dialog img{width:100%;height:230px;object-fit:cover}
+.dlg-b{padding:24px 26px 28px}
+.dlg-b h3{font-size:1.5rem;margin-bottom:4px}
+.dlg-b .desc{margin:10px 0}
+.dlg-b ul{padding-inline-start:20px;color:var(--muted);display:grid;gap:4px;margin:12px 0 20px}
+.dlg-a{display:flex;gap:10px;flex-wrap:wrap}
+.dlg-x{position:absolute;top:14px;inset-inline-end:14px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);
+ background:rgba(13,16,14,.85);color:var(--bone);font-size:1.1rem;cursor:pointer}
+footer{border-top:1px solid var(--line);padding:40px 0 110px;color:var(--muted);font-size:.9rem}
+.foot{display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.sticky{display:none}
+@media(max-width:900px){
+ nav{display:none} .hero{padding:28px 0 44px} .hero-g{grid-template-columns:1fr;gap:30px}
+ .beam{display:none} h1{font-size:2.15rem} .lead{font-size:1rem;margin:12px 0 18px}
+ .hero-meta{margin-top:22px;gap:18px}
+ .arches{min-height:380px} .arch.main{height:380px;width:72%} .arch.small{height:230px;width:48%}
+ .ritual{grid-template-columns:1fr} .rit{height:340px}
+ .grid{grid-template-columns:1fr} .split,.book-g{grid-template-columns:1fr}
+ .vgrid{grid-template-columns:1fr} .search{margin-inline-start:0;width:100%}
+ section{padding:52px 0}
+ .sticky{display:flex;position:fixed;bottom:0;inset-inline:0;z-index:60;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(13,16,14,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+ .sticky .btn{flex:1;justify-content:center;padding:13px}
+}
+@media(min-width:901px) and (max-width:1080px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+ html{scroll-behavior:auto} .wisp{display:none}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap hbar">
+ <a class="logo" href="#top" aria-label="مركز المنارة — الرئيسية">
+  <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 60 V34 a20 20 0 0 1 40 0 V60" fill="none" stroke="#c79a4b" stroke-width="2.5"/><path d="M27 60 L30 30 h4 L37 60 Z" fill="#ece3d0"/><path d="M28.5 44 h7 M27.8 52 h8.4" stroke="#0d100e" stroke-width="2.4"/><rect x="28" y="21" width="8" height="7" rx="1.5" fill="#c79a4b"/><path d="M36 22 L50 16 L50 29 Z" fill="#c79a4b" opacity=".45"/><path d="M28 22 L14 16 L14 29 Z" fill="#c79a4b" opacity=".22"/></svg>
+  <span><b>المنارة</b><small>للحلاقة والحمّام البخاري</small></span></a>
+ <nav aria-label="أقسام الموقع">
+  <a href="#ritual">الحمّام</a><a href="#services">الخدمات</a><a href="#specialist">الأخصائي</a><a href="#visit">العنوان</a>
+ </nav>
+ <a class="btn" href="https://wa.me/218930266664?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%AD%D8%AC%D8%B2%20%D9%81%D9%8A%20%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B1%D8%A9" target="_blank" rel="noopener">احجز واتساب</a>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="beam" aria-hidden="true"></div><div class="wrap hero-g">
+ <div>
+  <p class="kicker">مركز المنارة — الرحبة، بنغازي</p>
+  <h1>راحة جسمك،<br>ومظهرك <span class="hl">الأنيق</span><br>في مكان واحد</h1>
+  <p class="lead">حلاقة مضبوطة، حمّام بخاري ومغربي، ساونا وجاكوزي، ومساج يفكّ تعب اليوم. اختر خدمتك واحجز بضغطة واتساب — بدون انتظار وبدون لفّ.</p>
+  <div class="hero-cta">
+   <a class="btn" href="#book">احجز موعدك</a>
+   <a class="btn ghost" href="#services">شوف الخدمات</a>
+  </div>
+  <div class="hero-meta">
+   <span><b>الرحبة</b>شارع قصر عبدالسميع</span>
+   <span><b>الجمعة</b>4 عصرًا – 10 مساءً</span>
+   <span><b dir="ltr">0930266664</b>حجز واستفسار</span>
+  </div>
+ </div>
+ <div class="arches" aria-hidden="false">
+  <div class="arch main"><img src="assets/steam.jpg" alt="حمّام بخاري رخامي بإضاءة دافئة — صورة توضيحية" width="860" height="1075" fetchpriority="high"></div>
+  <div class="arch small"><img src="assets/barber.jpg" alt="حلّاق يقصّ شعر زبون — صورة توضيحية" width="1000" height="1250" loading="lazy"></div>
+  <span class="wisp w1" aria-hidden="true"></span><span class="wisp w2" aria-hidden="true"></span>
+  <p class="arch-cap">حمّام بخاري · ساونا · جاكوزي</p>
+ </div>
+</div></div>
+
+<div class="marq" aria-hidden="true"><div class="marq-in" id="marq"></div></div>
+
+<section id="ritual"><div class="wrap">
+ <div class="sec-h"><h2>ثلاثة أبواب للراحة</h2>
+ <p>ابدأ بالبخار، كمّل بالساونا، واختم بالجاكوزي — أو اختر بابًا واحدًا. اضغط أيّ صورة لتصفية الخدمات.</p></div>
+ <div class="ritual">
+  <button type="button" class="rit" data-goto="حمّام وبخار"><figure>
+   <img src="assets/steam.jpg" alt="حمّام بخاري — صورة توضيحية" width="860" height="1075" loading="lazy">
+   <figcaption><h3>حمّام بخاري</h3><p>بخار دافئ يفتح المسام ويرخي الجسم من أول دقيقة.</p></figcaption></figure></button>
+  <button type="button" class="rit" data-goto="حمّام وبخار"><figure>
+   <img src="assets/sauna.jpg" alt="ساونا خشبية — صورة توضيحية" width="1000" height="750" loading="lazy">
+   <figcaption><h3>ساونا</h3><p>حرارة خشبية جافة للتعرّق والاسترخاء العميق.</p></figcaption></figure></button>
+  <button type="button" class="rit" data-goto="حمّام وبخار"><figure>
+   <img src="assets/jacuzzi.jpg" alt="جاكوزي داخل المركز — صورة توضيحية" width="1000" height="750" loading="lazy">
+   <figcaption><h3>جاكوزي</h3><p>ماء دافئ وفقاعات تدليك للظهر والكتفين.</p></figcaption></figure></button>
+ </div>
+</div></section>
+
+<section id="services" style="padding-top:10px"><div class="wrap">
+ <div class="sec-h"><h2>الخدمات</h2>
+ <p>18 خدمة بين الحلاقة والحمّام والعناية والباقات. افتح تفاصيل أي خدمة، أو أضفها لحجزك وأرسله واتساب.</p></div>
+ <div class="tools">
+  <div class="tabs" role="group" aria-label="تصفية الخدمات"><button type="button" class="tab on" data-filter="الكل" aria-pressed="true">الكل</button><button type="button" class="tab" data-filter="حلاقة" aria-pressed="false">حلاقة</button><button type="button" class="tab" data-filter="حمّام وبخار" aria-pressed="false">حمّام وبخار</button><button type="button" class="tab" data-filter="عناية ومساج" aria-pressed="false">عناية ومساج</button><button type="button" class="tab" data-filter="باقات" aria-pressed="false">باقات</button></div>
+  <input class="search" id="q" type="search" placeholder="ابحث عن خدمة…" aria-label="ابحث عن خدمة">
+ </div>
+ <div class="grid" id="grid">
+    <article class="card" data-cat="حلاقة" data-name="قصّ شعر رجالي" data-desc="قصّة مضبوطة على شكل وجهك وطبيعة شعرك، بمقصّ وماكينة وتشطيب نظيف للحواف." data-mins="30" data-img="assets/barber.jpg">
+      <figure><img src="assets/barber.jpg" alt="قصّ شعر رجالي — صورة توضيحية" width="900" height="560" loading="lazy" decoding="async">
+      <span class="chip">حلاقة</span></figure>
+      <div class="card-b">
+        <div class="card-h"><h3>قصّ شعر رجالي</h3><p class="price">0 <small>د.ل</small></p></div>
+        <p class="desc">قصّة مضبوطة على شكل وجهك وطبيعة شعرك، بمقصّ وماكينة وتشطيب نظيف للحواف.</p>
+        <p class="meta">المدة التقريبية: 30 دقيقة</p>
+        <ul class="inc" hidden><li>استشارة سريعة قبل القصّ</li><li>غسيل وتصفيف خفيف</li><li>تشطيب حواف الرقبة</li></ul>
+        <div class="card-a">
+          <button type="button" class="btn ghost" data-detail>التفاصيل</button>
+          <button type="button" class="btn add" data-add aria-pressed="false">أضف للحجز</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="حلاقة" data-name="تدريج (فيد)" data-desc="تدريج متدرّج ناعم من الجوانب مع الحفاظ على طول الأعلى كما تحب، بدرجات دقيقة وخطّ نظيف." data-mins="35" data-img="assets/clipper.jpg">
+      <figure><img src="assets/clipper.jpg" alt="تدريج (فيد) — صورة توضيحية" width="900" height="560" loading="lazy" decoding="async">
+      <span class="chip">حلاقة</span></figure>
+      <div class="card-b">
+        <div class="card-h"><h3>تدريج (فيد)</h3><p class="price">0 <small>د.ل</small></p></div>
+        <p class="desc">تدريج متدرّج ناعم من الجوانب مع الحفاظ على طول الأعلى كما تحب، بدرجات دقيقة وخطّ نظيف.</p>
+        <p class="meta">المدة التقريبية: 35 دقيقة</p>
+        <ul class="inc" hidden><li>تحديد درجة التدريج</li><li>دمج سلس بدون خطوط</li><li>تشطيب بالموس حول الأذن</li></ul>
+        <div class="card-a">
+          <button type="button" class="btn ghost" data-detail>التفاصيل</button>
+          <button type="button" class="btn add" data-add aria-pressed="false">أضف للحجز</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="حلاقة" data-name="حلاقة لحية وتحديد" data-desc="تشذيب اللحية وتحديد خطوطها بما يناسب وجهك، مع ترطيب خفيف بعد الحلاقة." data-mins="25" data-img="assets/beard.jpg">
+      <figure><img src="assets/beard.jpg" alt="حلاقة لحية وتحديد — صورة توضيحية" width="900" height="560" loading="lazy" decoding="async">
+      <span class="chip">حلاقة</span></figure>
+      <div class="card-b">
+        <div class="card-h"><h3>حلاقة لحية وتحديد</h3><p class="price">0 <small>د.ل</small></p></div>
+        <p class="desc">تشذيب اللحية وتحديد خطوطها بما يناسب وجهك، مع ترطيب خفيف بعد الحلاقة.</p>
+        <p class="meta">المدة التقريبية: 25 دقيقة</p>
+        <ul class="inc" hidden><li>تشذيب وتوازن الطول</li><li>تحديد خطّ الخدّ والرقبة</li><li>زيت/بلسم لحية</li></ul>
+        <div class="card-a">
+          <button type="button" class="btn ghost" data-detail>التفاصيل</button>
+          <button type="button" class="btn add" data-add aria-pressed="false">أضف للحجز</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="حلاقة" data-name="حلاقة بالموس والفوطة الساخنة" data-desc="حلاقة كلاسيكية بالموس على الطريقة القديمة: فوطة ساخنة، رغوة غنية، ومرور هادئ على البشرة." data-mins="40" data-img="assets/beard.jpg">
+      <figure><img src="assets/beard.jpg" alt="حلاقة بالموس والفوطة الساخنة — صورة توضيحية" width="900" height="560" loading="lazy" decoding="async">
+      <span class="chip">حلاقة</span></figure>
+      <div class="card-b">
+        <div class="card-h"><h3>حلاقة بالموس والفوطة الساخنة</h3><p class="price">0 <small>د.ل</small></p></div>
+        <p class="desc">حلاقة كلاسيكية بالموس على الطريقة القديمة: فوطة ساخنة، رغوة غنية، ومرور هادئ على البشرة.</p>
+        <p class="meta">المدة التقريبية: 40 دقيقة</p>
+        <ul class="inc" hidden><li>فوطة ساخنة قبل الحلاقة</li><li>رغوة وفرشاة</li><li>فوطة باردة وترطيب ختامي</li></ul>
+        <div class="card-a">
+          <button type="button" class="btn ghost" data-detail>التفاصيل</button>
+          <button type="button" class="btn add" data-add aria-pressed="false">أضف للحجز</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="حلاقة" data-name="قصّ أطفال" data-desc="قصّة هادئة وسريعة للأطفال في أجواء مريحة، مع مراعاة حركة الصغار وصبرهم." data-mins="25" data-img="assets/shop.jpg">
+      <figure><img src="assets/shop.jpg" alt="قصّ أطفال — صورة توضيحية" width="900" height="560" loading="lazy" decoding="async">
+      <span class="chip">حلاقة</span></figure>
+      <div class="card-b">
+        <div class="card-h"><h3>قصّ أطفال</h3><p class="price">0 <small>د.ل</small></p></div>
+        <p class="desc">قصّة هادئة وسريعة للأطفال في أجواء مريحة، مع مراعاة حركة الصغار وصبرهم.</p>
+        <p class="meta">المدة التقريبية: 25 دقيقة</p>
+        <ul class="inc" hidden><li>قصّة مناسبة للعمر</li><li>تعامل هادئ مع الطفل</li><li>تصفيف خفيف</li></ul>
+        <div class="card-a">
+          <button type="button" class="btn ghost" data-detail>التفاصيل</button>
+          <button type="button" class="btn add" data-add aria-pressed="false">أضف للحجز</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="حلاقة" data-name="تصفيف وتثبيت" data-desc="تصفيف الشعر بعد القصّ أو قبل مناسبة، بمنتج تثبيت يناسب نوع شعرك بدون لمعان زائد." data-mins="15" data-img="assets/tools.jpg">
+      <figure><img src="assets/tools.jpg" alt="تصفيف وتثبيت — صورة توضيحية" width="900" height="560" loading="lazy" decoding="async">
+      <span class="chip">حلاقة</span></figure>
+      <div class="card-b">
+        <div class="card-h"><h3>تصفيف وتثبيت</h3><p class="price">0 <small>د.ل</small></p></div>
+        <p class="desc">تصفيف الشعر بعد القصّ أو قبل مناسبة، بمنتج تثبيت يناسب نوع شعرك بدون لمعان زائد.</p>
+        <p class="meta">المدة التقريبية: 15 دقيقة</p>
+        <ul class="inc" hidden><li>تجفيف وتشكيل</li><li>منتج تثبيت مناسب</li><li>لمسة أخيرة قبل الخروج</li></ul>
+        <div class="card-a">
+          <button type="button" class="btn ghost" data-detail>التفاصيل</button>
+          <button type="button" class="btn add" data-add aria-pressed="false">أضف للحجز</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="حمّام وبخار" data-name="حمّام بخاري" data-desc="جلسة بخار تفتح المسام وترخي العضلات بعد يوم طويل، في أجواء دافئة وهادئة." data-mins="45" data-img="assets/steam.jpg">
+      <figure><img src="assets/steam.jpg" alt="حمّام بخاري — صورة توضيحية" width="900" height="560" loading="lazy" decoding="async">
+      <span class="chip">حمّام وبخار</span></figure>
+      <div class="card-b">
+        <div class="card-h"><h3>حمّام بخاري</h3><p class="price">0 <small>د.ل</small></p></div>
+        <p class="desc">جلسة بخار تفتح المسام وترخي العضلات بعد يوم طويل، في أجواء دافئة وهادئة.</p>
+        <p class="meta">المدة التقريبية: 45 دقيقة</p>
+        <ul class="inc" hidden><li>جلسة بخار كاملة</li><li>منشفة وماء للشرب</li><li>وقت استرخاء بعد الجلسة</li></ul>
+        <div class="card-a">
+          <button type="button" class="btn ghost" data-detail>التفاصيل</button>
+          <button type="button" class="btn add" data-add aria-pressed="false">أضف للحجز</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="حمّام وبخار" data-name="حمّام مغربي" data-desc="طقس الحمّام المغربي الكامل: بخار، صابون مغربي، وتقشير بالليفة لإزالة الجلد الميّت." data-mins="60" data-img="assets/towels.jpg">
+      <figure><img src="assets/towels.jpg" alt="حمّام مغربي — صورة توضيحية" width="900" height="560" loading="lazy" decoding="async">
+      <span class="chip">حمّام وبخار</span></figure>
+      <div class="card-b">
+        <div class="card-h"><h3>حمّام مغربي</h3><p class="price">0 <small>د.ل</small></p></div>
+        <p class="desc">طقس الحمّام المغربي الكامل: بخار، صابون مغربي، وتقشير بالليفة لإزالة الجلد الميّت.</p>
+        <p class="meta">المدة التقريبية: 60 دقيقة</p>
+        <ul class="inc" hidden><li>بخار تحضيري</li><li>صابون مغربي وتقشير بالليفة</li><li>ترطيب بعد الحمّام</li></ul>
+        <div class="card-a">
+          <button type="button" class="btn ghost" data-detail>التفاصيل</button>
+          <button type="button" class="btn add" data-add aria-pressed="false">أضف للحجز</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="حمّام وبخار" data-name="ساونا" data-desc="حرارة جافة في غرفة خشبية تساعد على التعرّق والاسترخاء وتخفيف شدّ العضلات." data-mins="30" data-img="assets/sauna.jpg">
+      <figure><img src="assets/sauna.jpg" alt="ساونا — صورة توضيحية" width="900" height="560" loading="lazy" decoding="async">
+      <span class="chip">حمّام وبخار</span></figure>
+      <div class="card-b">
+        <div class="card-h"><h3>ساونا</h3><p class="price">0 <small>د.ل</small></p></div>
+        <p class="desc">حرارة جافة في غرفة خشبية تساعد على التعرّق والاسترخاء وتخفيف شدّ العضلات.</p>
+        <p class="meta">المدة التقريبية: 30 دقيقة</p>
+        <ul class="inc" hidden><li>جلسة ساونا خشبية</li><li>منشفة نظيفة</li><li>إرشاد لزمن الجلسة الآمن</li></ul>
+        <div class="card-a">
+          <button type="button" class="btn ghost" data-detail>التفاصيل</button>
+          <button type="button" class="btn add" data-add aria-pressed="false">أضف للحجز</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="حمّام وبخار" data-name="جاكوزي" data-desc="ماء دافئ وفقاعات تدليك تخفّف توتّر الظهر والكتفين، مثالي بعد الحمّام أو قبله." data-mins="30" data-img="assets/jacuzzi.jpg">
+      <figure><img src="assets/jacuzzi.jpg" alt="جاكوزي — صورة توضيحية" width="900" height="560" loading="lazy" decoding="async">
+      <span class="chip">حمّام وبخار</span></figure>
+      <div class="card-b">
+        <div class="card-h"><h3>جاكوزي</h3><p class="price">0 <small>د.ل</small></p></div>
+        <p class="desc">ماء دافئ وفقاعات تدليك تخفّف توتّر الظهر والكتفين، مثالي بعد الحمّام أو قبله.</p>
+        <p class="meta">المدة التقريبية: 30 دقيقة</p>
+        <ul class="inc" hidden><li>جلسة جاكوزي دافئة</li><li>فقاعات تدليك</li><li>منشفة ووقت راحة</li></ul>
+        <div class="card-a">
+          <button type="button" class="btn ghost" data-detail>التفاصيل</button>
+          <button type="button" class="btn add" data-add aria-pressed="false">أضف للحجز</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="عناية ومساج" data-name="مساج استرخائي" data-desc="مساج هادئ بضغط متوسط يخفّف توتّر اليوم ويعيد للجسم راحته، على يد أخصائي الحمّام والمساج." data-mins="45" data-img="assets/massage.jpg">
+      <figure><img src="assets/massage.jpg" alt="مساج استرخائي — صورة توضيحية" width="900" height="560" loading="lazy" decoding="async">
+      <span class="chip">عناية ومساج</span></figure>
+      <div class="card-b">
+        <div class="card-h"><h3>مساج استرخائي</h3><p class="price">0 <small>د.ل</small></p></div>
+        <p class="desc">مساج هادئ بضغط متوسط يخفّف توتّر اليوم ويعيد للجسم راحته، على يد أخصائي الحمّام والمساج.</p>
+        <p class="meta">المدة التقريبية: 45 دقيقة</p>
+        <ul class="inc" hidden><li>ضغط يُضبط حسب راحتك</li><li>زيوت مساج</li><li>أجواء هادئة</li></ul>
+        <div class="card-a">
+          <button type="button" class="btn ghost" data-detail>التفاصيل</button>
+          <button type="button" class="btn add" data-add aria-pressed="false">أضف للحجز</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="عناية ومساج" data-name="مساج عميق للعضلات" data-desc="ضغط أعمق على نقاط الشدّ في الظهر والكتفين والرقبة، مناسب لمن يعمل واقفًا أو يتمرّن." data-mins="60" data-img="assets/massage.jpg">
+      <figure><img src="assets/massage.jpg" alt="مساج عميق للعضلات — صورة توضيحية" width="900" height="560" loading="lazy" decoding="async">
+      <span class="chip">عناية ومساج</span></figure>
+      <div class="card-b">
+        <div class="card-h"><h3>مساج عميق للعضلات</h3><p class="price">0 <small>د.ل</small></p></div>
+        <p class="desc">ضغط أعمق على نقاط الشدّ في الظهر والكتفين والرقبة، مناسب لمن يعمل واقفًا أو يتمرّن.</p>
+        <p class="meta">المدة التقريبية: 60 دقيقة</p>
+        <ul class="inc" hidden><li>تركيز على مناطق الشدّ</li><li>ضغط تدريجي آمن</li><li>نصائح إطالة بسيطة</li></ul>
+        <div class="card-a">
+          <button type="button" class="btn ghost" data-detail>التفاصيل</button>
+          <button type="button" class="btn add" data-add aria-pressed="false">أضف للحجز</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="عناية ومساج" data-name="تنظيف بشرة" data-desc="تنظيف عميق للوجه يزيل الأوساخ والدهون الزائدة ويترك البشرة أنقى وأنعم." data-mins="40" data-img="assets/facial.jpg">
+      <figure><img src="assets/facial.jpg" alt="تنظيف بشرة — صورة توضيحية" width="900" height="560" loading="lazy" decoding="async">
+      <span class="chip">عناية ومساج</span></figure>
+      <div class="card-b">
+        <div class="card-h"><h3>تنظيف بشرة</h3><p class="price">0 <small>د.ل</small></p></div>
+        <p class="desc">تنظيف عميق للوجه يزيل الأوساخ والدهون الزائدة ويترك البشرة أنقى وأنعم.</p>
+        <p class="meta">المدة التقريبية: 40 دقيقة</p>
+        <ul class="inc" hidden><li>تنظيف وبخار خفيف</li><li>إزالة رؤوس سوداء عند الحاجة</li><li>ترطيب ختامي</li></ul>
+        <div class="card-a">
+          <button type="button" class="btn ghost" data-detail>التفاصيل</button>
+          <button type="button" class="btn add" data-add aria-pressed="false">أضف للحجز</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="عناية ومساج" data-name="ماسك وجه" data-desc="ماسك مهدّئ بعد الحلاقة أو التنظيف، يخفّف الاحمرار وينعش البشرة." data-mins="25" data-img="assets/towels.jpg">
+      <figure><img src="assets/towels.jpg" alt="ماسك وجه — صورة توضيحية" width="900" height="560" loading="lazy" decoding="async">
+      <span class="chip">عناية ومساج</span></figure>
+      <div class="card-b">
+        <div class="card-h"><h3>ماسك وجه</h3><p class="price">0 <small>د.ل</small></p></div>
+        <p class="desc">ماسك مهدّئ بعد الحلاقة أو التنظيف، يخفّف الاحمرار وينعش البشرة.</p>
+        <p class="meta">المدة التقريبية: 25 دقيقة</p>
+        <ul class="inc" hidden><li>ماسك مناسب لنوع البشرة</li><li>كمّادات باردة</li><li>ترطيب خفيف</li></ul>
+        <div class="card-a">
+          <button type="button" class="btn ghost" data-detail>التفاصيل</button>
+          <button type="button" class="btn add" data-add aria-pressed="false">أضف للحجز</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="عناية ومساج" data-name="عناية بفروة الرأس" data-desc="تدليك وتنظيف لفروة الرأس يساعد على تخفيف القشرة والحكّة ويمنح إحساسًا بالانتعاش." data-mins="30" data-img="assets/facial.jpg">
+      <figure><img src="assets/facial.jpg" alt="عناية بفروة الرأس — صورة توضيحية" width="900" height="560" loading="lazy" decoding="async">
+      <span class="chip">عناية ومساج</span></figure>
+      <div class="card-b">
+        <div class="card-h"><h3>عناية بفروة الرأس</h3><p class="price">0 <small>د.ل</small></p></div>
+        <p class="desc">تدليك وتنظيف لفروة الرأس يساعد على تخفيف القشرة والحكّة ويمنح إحساسًا بالانتعاش.</p>
+        <p class="meta">المدة التقريبية: 30 دقيقة</p>
+        <ul class="inc" hidden><li>تدليك فروة الرأس</li><li>غسيل علاجي خفيف</li><li>تجفيف وتصفيف</li></ul>
+        <div class="card-a">
+          <button type="button" class="btn ghost" data-detail>التفاصيل</button>
+          <button type="button" class="btn add" data-add aria-pressed="false">أضف للحجز</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="باقات" data-name="باقة العريس" data-desc="تجهيز كامل ليومك الكبير: قصّ، لحية، حمّام بخاري، تنظيف بشرة ومساج خفيف — كل شيء في زيارة واحدة." data-mins="120" data-img="assets/beard.jpg">
+      <figure><img src="assets/beard.jpg" alt="باقة العريس — صورة توضيحية" width="900" height="560" loading="lazy" decoding="async">
+      <span class="chip">باقات</span></figure>
+      <div class="card-b">
+        <div class="card-h"><h3>باقة العريس</h3><p class="price">0 <small>د.ل</small></p></div>
+        <p class="desc">تجهيز كامل ليومك الكبير: قصّ، لحية، حمّام بخاري، تنظيف بشرة ومساج خفيف — كل شيء في زيارة واحدة.</p>
+        <p class="meta">المدة التقريبية: 120 دقيقة</p>
+        <ul class="inc" hidden><li>قصّ شعر + حلاقة لحية</li><li>حمّام بخاري أو مغربي</li><li>تنظيف بشرة وماسك</li><li>مساج استرخائي قصير</li></ul>
+        <div class="card-a">
+          <button type="button" class="btn ghost" data-detail>التفاصيل</button>
+          <button type="button" class="btn add" data-add aria-pressed="false">أضف للحجز</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="باقات" data-name="باقة المنارة الكاملة" data-desc="يوم راحة متكامل: حلاقة، حمّام، ساونا أو جاكوزي، ومساج — راحة جسمك ومظهرك الأنيق في مكان واحد." data-mins="150" data-img="assets/steam.jpg">
+      <figure><img src="assets/steam.jpg" alt="باقة المنارة الكاملة — صورة توضيحية" width="900" height="560" loading="lazy" decoding="async">
+      <span class="chip">باقات</span></figure>
+      <div class="card-b">
+        <div class="card-h"><h3>باقة المنارة الكاملة</h3><p class="price">0 <small>د.ل</small></p></div>
+        <p class="desc">يوم راحة متكامل: حلاقة، حمّام، ساونا أو جاكوزي، ومساج — راحة جسمك ومظهرك الأنيق في مكان واحد.</p>
+        <p class="meta">المدة التقريبية: 150 دقيقة</p>
+        <ul class="inc" hidden><li>قصّ + لحية</li><li>حمّام بخاري + ساونا/جاكوزي</li><li>مساج استرخائي</li><li>تنظيف بشرة</li></ul>
+        <div class="card-a">
+          <button type="button" class="btn ghost" data-detail>التفاصيل</button>
+          <button type="button" class="btn add" data-add aria-pressed="false">أضف للحجز</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-cat="باقات" data-name="باقة حلاقة + حمّام" data-desc="الأكثر طلبًا: قصّة نظيفة ثم جلسة بخار أو ساونا تخرج بعدها خفيفًا ومنتعشًا." data-mins="75" data-img="assets/sauna.jpg">
+      <figure><img src="assets/sauna.jpg" alt="باقة حلاقة + حمّام — صورة توضيحية" width="900" height="560" loading="lazy" decoding="async">
+      <span class="chip">باقات</span></figure>
+      <div class="card-b">
+        <div class="card-h"><h3>باقة حلاقة + حمّام</h3><p class="price">0 <small>د.ل</small></p></div>
+        <p class="desc">الأكثر طلبًا: قصّة نظيفة ثم جلسة بخار أو ساونا تخرج بعدها خفيفًا ومنتعشًا.</p>
+        <p class="meta">المدة التقريبية: 75 دقيقة</p>
+        <ul class="inc" hidden><li>قصّ شعر أو لحية</li><li>حمّام بخاري أو ساونا</li><li>منشفة ووقت راحة</li></ul>
+        <div class="card-a">
+          <button type="button" class="btn ghost" data-detail>التفاصيل</button>
+          <button type="button" class="btn add" data-add aria-pressed="false">أضف للحجز</button>
+        </div>
+      </div>
+    </article>
+ </div>
+ <p class="empty" id="empty">ما لقينا خدمة بهذا الاسم — جرّب كلمة ثانية أو اسألنا واتساب.</p>
+ <p class="note">الأسعار المعروضة (0 د.ل) مؤقتة في هذه النسخة التجريبية وتُؤكَّد عند الحجز، والمدد تقريبية. الصور توضيحية وليست من داخل المركز.</p>
+</div></section>
+
+<section id="specialist"><div class="wrap split">
+ <div class="arch"><img src="assets/massage.jpg" alt="جلسة مساج استرخائي — صورة توضيحية" width="1000" height="750" loading="lazy"></div>
+ <div>
+  <p class="kicker">الحمّام والمساج</p>
+  <h2 style="font-size:clamp(1.7rem,3.4vw,2.5rem);font-weight:800">محمد خالد، أخصائي الحمّام البخاري والمساج</h2>
+  <p style="color:var(--muted);margin-top:12px">جلسات استرخاء للجسم وخدمات خاصة للعرسان، بضغط يُضبط على راحتك ووقت لا يستعجلك أحد فيه.</p>
+  <ul class="facts">
+   <li><span class="dot"></span><span><b>مساج استرخائي وعميق</b> — لتعب الظهر والكتفين والرقبة.</span></li>
+   <li><span class="dot"></span><span><b>حمّام بخاري ومغربي</b> — بخار وتقشير وترطيب في جلسة واحدة.</span></li>
+   <li><span class="dot"></span><span><b>تجهيز عرسان</b> — باقة كاملة قبل يومك الكبير.</span></li>
+  </ul>
+  <p style="margin-top:26px"><a class="btn" href="#book">احجز جلسة مساج</a></p>
+ </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+ <div class="sec-h"><h2>وين تلقانا</h2><p>في قلب الرحبة، قريب منك أينما كنت في بنغازي.</p></div>
+ <div class="vgrid">
+  <div class="vcard"><h3>العنوان</h3><p>الرحبة – شارع قصر عبدالسميع – مقابل المطبخ العربي، بنغازي</p>
+   <p style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&amp;query=%D9%85%D8%B1%D9%83%D8%B2+%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B1%D8%A9+%D9%84%D9%84%D8%AD%D9%84%D8%A7%D9%82%D8%A9+%D9%88%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%85+%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A+%D8%A7%D9%84%D8%B1%D8%AD%D8%A8%D8%A9+%D8%A8%D9%86%D8%BA%D8%A7%D8%B2%D9%8A" target="_blank" rel="noopener">افتح في خرائط Google ←</a></p></div>
+  <div class="vcard"><h3>الحجز والاستفسار</h3>
+   <p><a class="big-phone" href="tel:+218930266664">0930266664</a></p>
+   <p>اتصال أو واتساب — ردّنا أسرع على الواتساب.</p></div>
+  <div class="vcard"><h3>ساعات العمل</h3>
+   <p><b style="color:var(--bone)">الجمعة:</b> 4 عصرًا – 10 مساءً</p>
+   <p>باقي الأيام: اسألنا واتساب عن مواعيد اليوم قبل ما تجي.</p>
+   <p style="margin-top:10px"><a href="https://www.facebook.com/Almanara.C.B" target="_blank" rel="noopener">صفحتنا على فيسبوك ←</a></p></div>
+ </div>
+</div></section>
+
+<section id="book"><div class="wrap">
+ <div class="sec-h"><h2>احجز في دقيقة</h2>
+ <p>اختر خدماتك من القائمة فوق، اكتب اسمك والوقت اللي يناسبك، وأرسل الطلب واتساب. نأكّد لك الموعد بالردّ.</p></div>
+ <div class="book-g">
+  <div class="sel" aria-live="polite">
+   <h3>خدماتك المختارة</h3>
+   <p class="none" id="selNone">لسّا ما اخترت شيء — اضغط «أضف للحجز» على أي خدمة.</p>
+   <ul id="selList"></ul>
+   <div class="total"><span>المجموع التقديري</span><span id="selTotal">0 د.ل</span></div>
+   <p class="note">السعر النهائي يُؤكَّد عند الحجز.</p>
+  </div>
+  <form class="book" id="bookForm">
+   <label>الاسم<input id="bName" type="text" placeholder="اسمك الكريم" autocomplete="name"></label>
+   <label>اليوم والوقت المفضّل<input id="bWhen" type="text" placeholder="مثال: اليوم بعد المغرب / الجمعة 6 مساءً"></label>
+   <label>ملاحظة (اختياري)<input id="bNote" type="text" placeholder="أي شيء تبي نعرفه قبل ما تجي؟"></label>
+   <a class="btn" id="waSend" href="https://wa.me/218930266664" target="_blank" rel="noopener">أرسل الحجز واتساب</a>
+   <p class="note" style="margin:0">أو اتصل مباشرة: <a href="tel:+218930266664" dir="ltr">0930266664</a></p>
+  </form>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap foot">
+ <p><b class="kufi" style="color:var(--bone)">مركز المنارة</b> — للحلاقة والحمّام البخاري · الرحبة – شارع قصر عبدالسميع – مقابل المطبخ العربي، بنغازي</p>
+ <p>نسخة تجريبية من واجهة WAJHA · الصور توضيحية</p>
+</div></footer>
+
+<div class="sticky">
+ <a class="btn ghost" href="tel:+218930266664">اتصال</a>
+ <a class="btn" href="#book">احجز واتساب</a>
+</div>
+
+<dialog id="dlg" aria-labelledby="dlgTitle">
+ <button type="button" class="dlg-x" id="dlgX" aria-label="إغلاق">✕</button>
+ <img id="dlgImg" src="assets/steam.jpg" alt="" width="900" height="460">
+ <div class="dlg-b">
+  <div class="card-h"><h3 id="dlgTitle"></h3><p class="price">0 <small>د.ل</small></p></div>
+  <p class="meta" id="dlgMeta"></p>
+  <p class="desc" id="dlgDesc"></p>
+  <p class="kufi" style="font-weight:700">تشمل الخدمة:</p>
+  <ul id="dlgInc"></ul>
+  <div class="dlg-a">
+   <button type="button" class="btn" id="dlgAdd">أضف للحجز</button>
+   <a class="btn ghost" id="dlgWa" href="https://wa.me/218930266664" target="_blank" rel="noopener">احجزها واتساب مباشرة</a>
+  </div>
+ </div>
+</dialog>
+
+<script src="assets/gsap.min.js"></script>
+<script src="assets/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+"use strict";
+var WA="218930266664";
+/* marquee content (duplicated for loop) */
+var words=["حلاقة","حمّام بخاري","حمّام مغربي","ساونا","جاكوزي","مساج","تنظيف بشرة","باقة عريس"];
+var seq=words.map(function(w){return "<span>"+w+"</span><i>✦</i>"}).join("");
+document.getElementById("marq").innerHTML=seq+seq;
+/* filter + search */
+var cards=[].slice.call(document.querySelectorAll(".card")),filter="الكل",q="";
+function apply(){
+ var shown=0;
+ cards.forEach(function(c){
+  var ok=(filter==="الكل"||c.dataset.cat===filter)&&(!q||c.dataset.name.indexOf(q)>-1||c.dataset.desc.indexOf(q)>-1);
+  c.style.display=ok?"":"none"; if(ok)shown++;
+ });
+ document.getElementById("empty").style.display=shown?"none":"block";
+}
+document.querySelectorAll(".tab").forEach(function(t){
+ t.addEventListener("click",function(){
+  document.querySelectorAll(".tab").forEach(function(x){x.classList.remove("on");x.setAttribute("aria-pressed","false")});
+  t.classList.add("on");t.setAttribute("aria-pressed","true");filter=t.dataset.filter;apply();
+ });
+});
+document.getElementById("q").addEventListener("input",function(e){q=e.target.value.trim();apply()});
+document.querySelectorAll("[data-goto]").forEach(function(b){
+ b.addEventListener("click",function(){
+  var t=document.querySelector('.tab[data-filter="'+b.dataset.goto+'"]'); if(t)t.click();
+  document.getElementById("services").scrollIntoView({behavior:"smooth"});
+ });
+});
+/* booking selection */
+var sel=new Map();
+var selList=document.getElementById("selList"),selNone=document.getElementById("selNone");
+function renderSel(){
+ selList.innerHTML=""; selNone.style.display=sel.size?"none":"block";
+ sel.forEach(function(v,name){
+  var li=document.createElement("li");
+  li.innerHTML="<span></span><span>0 د.ل <button type='button' aria-label='إزالة'>✕</button></span>";
+  li.firstChild.textContent=name;
+  li.querySelector("button").addEventListener("click",function(){toggle(name,false)});
+  selList.appendChild(li);
+ });
+ document.getElementById("selTotal").textContent="0 د.ل";
+ updateWa();
+}
+function toggle(name,force){
+ var has=sel.has(name),want=force!==undefined?force:!has;
+ if(want)sel.set(name,true);else sel.delete(name);
+ cards.forEach(function(c){
+  if(c.dataset.name===name){
+   var b=c.querySelector("[data-add]");
+   b.setAttribute("aria-pressed",want?"true":"false");
+   b.textContent=want?"✓ في حجزك":"أضف للحجز";
+  }
+ });
+ renderSel();
+}
+cards.forEach(function(c){
+ c.querySelector("[data-add]").addEventListener("click",function(){toggle(c.dataset.name)});
+});
+/* whatsapp message */
+function updateWa(){
+ var name=document.getElementById("bName").value.trim(),
+     when=document.getElementById("bWhen").value.trim(),
+     note=document.getElementById("bNote").value.trim(),lines=[];
+ lines.push("السلام عليكم، نبي نحجز في مركز المنارة.");
+ if(sel.size)lines.push("الخدمات: "+Array.from(sel.keys()).join(" + "));
+ if(name)lines.push("الاسم: "+name);
+ if(when)lines.push("الوقت المفضّل: "+when);
+ if(note)lines.push("ملاحظة: "+note);
+ document.getElementById("waSend").href="https://wa.me/"+WA+"?text="+encodeURIComponent(lines.join("\n"));
+}
+["bName","bWhen","bNote"].forEach(function(id){document.getElementById(id).addEventListener("input",updateWa)});
+updateWa();
+/* detail dialog */
+var dlg=document.getElementById("dlg"),cur=null;
+cards.forEach(function(c){
+ c.querySelector("[data-detail]").addEventListener("click",function(){
+  cur=c;
+  document.getElementById("dlgTitle").textContent=c.dataset.name;
+  document.getElementById("dlgMeta").textContent=c.dataset.cat+" · المدة التقريبية "+c.dataset.mins+" دقيقة";
+  document.getElementById("dlgDesc").textContent=c.dataset.desc;
+  document.getElementById("dlgImg").src=c.dataset.img;
+  document.getElementById("dlgImg").alt=c.dataset.name+" — صورة توضيحية";
+  document.getElementById("dlgInc").innerHTML=c.querySelector(".inc").innerHTML;
+  document.getElementById("dlgWa").href="https://wa.me/"+WA+"?text="+
+   encodeURIComponent("السلام عليكم، نبي نحجز خدمة: "+c.dataset.name+" في مركز المنارة.");
+  if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","");
+ });
+});
+document.getElementById("dlgX").addEventListener("click",function(){dlg.close()});
+dlg.addEventListener("click",function(e){if(e.target===dlg)dlg.close()});
+document.getElementById("dlgAdd").addEventListener("click",function(){
+ if(cur)toggle(cur.dataset.name,true); dlg.close();
+ document.getElementById("book").scrollIntoView({behavior:"smooth"});
+});
+/* motion */
+var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if(window.gsap&&!reduced){
+ gsap.registerPlugin(ScrollTrigger);
+ gsap.from(".hero h1, .hero .lead, .hero-cta, .hero-meta",{y:26,opacity:0,duration:.7,stagger:.09,ease:"power3.out",clearProps:"all"});
+ gsap.from(".arch.main",{y:50,opacity:0,duration:1.1,ease:"power3.out"});
+ gsap.from(".arch.small",{y:70,opacity:0,duration:1.1,delay:.25,ease:"power3.out"});
+ gsap.to(".arch.main img",{yPercent:8,ease:"none",scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:true}});
+ gsap.utils.toArray(".rit,.card,.vcard").forEach(function(el,i){
+  gsap.from(el,{y:30,opacity:0,duration:.65,ease:"power2.out",immediateRender:false,clearProps:"transform,opacity",
+   scrollTrigger:{trigger:el,start:"top 94%",once:true}});
+ });
+}
+})();
+</script>
+</body>
+</html>
